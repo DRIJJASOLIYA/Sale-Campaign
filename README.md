@@ -1,4 +1,4 @@
-# Sale Campaign API
+# PRODUCT MANAGEMENT SYSTEM
 
 Spring Boot backend for product pricing and campaign-based discounts.
 
